@@ -53,3 +53,28 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# MIMIC-IV patient-level data
+mimiciv.csv
+mimiciv2.csv
+*.csv
+
+# Derived patient-level datasets
+data/
+local_data/
+*.rds
+*.RData
+*.rda
+*.parquet
+
+# Analysis outputs
+output/
+results/
+*.pdf
+*.docx
+*.xlsx
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
